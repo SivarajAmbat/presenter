@@ -2,7 +2,7 @@
 
 This is a simple countdown timer for events.
 
-To use the app, go to: https://sivarajdxc.github.io/presenter/
+To use the app, go to: https://sivarajambat.github.io/presenter/
 
 In the timer control panel on the top left,
 - Select the type of timer - Start / Break
